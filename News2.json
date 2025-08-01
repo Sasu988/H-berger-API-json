@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "Entries": [
+    {
+      "Title": "MClands - Réglements",
+      "Date": "01-08-2025",
+      "Description": "Voici le réglements",
+      "Image": "ZRLgxSp.jpg",
+      "Type": "important",
+      "Author": "MClandStudio",
+      "Tags": [
+        "MCLands",
+        "Minecraft",
+        "Launcher",
+        "Windows",
+    ],
+      "Links": {
+        "Other": [
+          "https://steplauncher.web.app/"]
+      }
+    },
+    {
+      "Title": "Réseaux Disponibles pour MClands",
+      "Date": "01-08-2025",
+      "Description": "Sur notre chaîne, vous retrouverez des best-of, des épisodes RP ainsi que des aventures Multijoueur. N’hésitez pas à enregistrer vos sessions, même si vous n’avez pas de chaîne YouTube !Des logiciels comme OBS ou Medal permettent de capturer vos parties.Si vous le souhaitez, vous pouvez nous envoyer vos clips pour qu’on les intègre dans les vidéos officielles ou dans les best-of de MClands !Vous y trouverez également des SHORTS **(publicités, sketchs, moments drôles...)",
+      "Image": "",
+      "Type": "",
+      "Links": {
+	"Discord": "https://discord.gg/SDmFPufs",
+        "Youtube": "https://www.youtube.com/@MClands0",
+        "Tiktok": "https://www.tiktok.com/@mclands0",
+        "NPM": ""
+      }
+    }
+  ]
+}
